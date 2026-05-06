@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZACHOMOTERE — Our Impact</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .page-hero {
+      min-height: 40vh; display: flex; flex-direction: column; justify-content: center;
+      padding: 8rem 8vw 4rem;
+      background: var(--brown-deep);
+    }
+    .page-hero .section-label { color: var(--sand); }
+    .page-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight: 700; color: var(--cream);
+    }
+    .page-hero h1 em { color: var(--terracotta-light); font-style: italic; }
+    .page-hero p { font-size: 1.05rem; color: var(--sand); max-width: 540px; margin-top: 1rem; line-height: 1.75; }
+
+    .big-stats {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 0; background: var(--terracotta);
+    }
+    .big-stat {
+      padding: 3rem 2rem; text-align: center;
+      border-right: 1px solid rgba(255,255,255,0.2);
+    }
+    .big-stat:last-child { border-right: none; }
+    .big-stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem; font-weight: 700; color: #fff;
+    }
+    .big-stat-label { font-size: 0.85rem; color: rgba(255,255,255,0.8); margin-top: 0.5rem; line-height: 1.5; }
+
+    .impact-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem;
+    }
+    .impact-num-card {
+      padding: 2rem; border-radius: 14px;
+      background: var(--cream); border: 1px solid rgba(196,97,42,0.1);
+    }
+    .impact-num-card .big-num {
+      font-family: 'Playfair Display', serif; font-size: 2.4rem; font-weight: 700; color: var(--terracotta);
+    }
+    .impact-num-card .num-label { font-size: 0.9rem; color: var(--text-mid); margin-top: 0.4rem; line-height: 1.6; }
+
+    .report-card {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.5rem 2rem; border-radius: 12px; background: var(--cream);
+      border: 1px solid rgba(196,97,42,0.1); margin-bottom: 1rem;
+      transition: box-shadow 0.2s;
+    }
+    .report-card:hover { box-shadow: 0 8px 24px rgba(59,35,20,0.1); }
+    .report-card h4 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; color: var(--brown-deep); }
+    .report-card span { font-size: 0.8rem; color: var(--text-light); margin-top: 0.2rem; display: block; }
+    .report-card a {
+      color: var(--terracotta); font-size: 0.85rem; font-weight: 500;
+      text-decoration: none; white-space: nowrap;
+    }
+
+    @media (max-width: 900px) {
+      .big-stats { grid-template-columns: repeat(2, 1fr); }
+      .impact-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .big-stats { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="section-label">Our Impact</div>
+  <h1>Numbers That Tell <em>Real Stories</em></h1>
+  <p>Behind every figure is a family that now sleeps safely, a child who can read, or a mother who runs her own business.</p>
+</div>
+
+<!-- BIG STATS -->
+<div class="big-stats">
+  <div class="big-stat"><div class="big-stat-num">42K+</div><div class="big-stat-label">People lifted from extreme poverty</div></div>
+  <div class="big-stat"><div class="big-stat-num">3,200</div><div class="big-stat-label">Homes built or renovated</div></div>
+  <div class="big-stat"><div class="big-stat-num">8,500</div><div class="big-stat-label">Children enrolled via scholarships</div></div>
+  <div class="big-stat"><div class="big-stat-num">94%</div><div class="big-stat-label">Employment rate after training</div></div>
+</div>
+
+<!-- DETAILED IMPACT -->
+<section class="section">
+  <div class="section-label">Program by Program</div>
+  <div class="section-title">Measuring What <em>Matters</em></div>
+  <div class="impact-grid">
+    <div class="impact-num-card"><div class="big-num">120+</div><div class="num-label">Active food cooperatives supplying communities year-round</div></div>
+    <div class="impact-num-card"><div class="big-num">15,000</div><div class="num-label">Families receiving consistent food aid monthly</div></div>
+    <div class="impact-num-card"><div class="big-num">6,400</div><div class="num-label">Adults completing vocational training programs since 2009</div></div>
+    <div class="impact-num-card"><div class="big-num">₦2.1B</div><div class="num-label">Total aid and resources distributed across all programs</div></div>
+    <div class="impact-num-card"><div class="big-num">62%</div><div class="num-label">Of scholarship recipients are girls or young women</div></div>
+    <div class="impact-num-card"><div class="big-num">87%</div><div class="num-label">Of every naira donated goes directly to field programs</div></div>
+  </div>
+</section>
+
+<!-- ANNUAL REPORTS -->
+<section class="section" style="background:var(--cream);">
+  <div class="section-label">Transparency</div>
+  <div class="section-title">Annual <em>Reports</em></div>
+  <p style="color:var(--text-mid);margin-bottom:2rem;font-size:0.95rem;">We publish full financial and programmatic reports every year. Our books are open.</p>
+  <div class="report-card">
+    <div><h4>ZACHOMOTERE Annual Report 2025</h4><span>Programs • Financials • Stories • Audit Summary</span></div>
+    <a href="#">Download PDF →</a>
+  </div>
+  <div class="report-card">
+    <div><h4>ZACHOMOTERE Annual Report 2024</h4><span>Programs • Financials • Stories • Audit Summary</span></div>
+    <a href="#">Download PDF →</a>
+  </div>
+  <div class="report-card">
+    <div><h4>ZACHOMOTERE Annual Report 2023</h4><span>Programs • Financials • Stories • Audit Summary</span></div>
+    <a href="#">Download PDF →</a>
+  </div>
+</section>
+
+<script src="../js/layout.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

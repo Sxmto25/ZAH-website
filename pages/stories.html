@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZACHOMOTERE — Stories</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .page-hero {
+      min-height: 38vh; display: flex; flex-direction: column; justify-content: center;
+      padding: 8rem 8vw 4rem; background: var(--cream);
+    }
+    .page-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight: 700; color: var(--brown-deep);
+    }
+    .page-hero h1 em { color: var(--terracotta); font-style: italic; }
+    .page-hero p { font-size: 1.05rem; color: var(--text-mid); max-width: 540px; margin-top: 1rem; line-height: 1.75; }
+
+    .stories-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem; margin-top: 1rem;
+    }
+    .story-card {
+      border-radius: 16px; overflow: hidden;
+      background: var(--cream); transition: transform 0.3s;
+      border: 1px solid rgba(196,97,42,0.1);
+    }
+    .story-card:hover { transform: translateY(-4px); }
+    .story-img {
+      height: 200px; display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+    }
+    .story-body { padding: 1.5rem; }
+    .story-tag {
+      display: inline-block; background: rgba(196,97,42,0.1);
+      color: var(--terracotta); font-size: 0.72rem; font-weight: 500;
+      letter-spacing: 1px; text-transform: uppercase;
+      padding: 0.3rem 0.8rem; border-radius: 50px; margin-bottom: 0.8rem;
+    }
+    .story-card h3 {
+      font-family: 'Playfair Display', serif; font-size: 1.1rem;
+      font-weight: 700; color: var(--brown-deep); margin-bottom: 0.6rem; line-height: 1.35;
+    }
+    .story-card p { font-size: 0.875rem; color: var(--text-mid); line-height: 1.65; }
+    .story-link {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      color: var(--terracotta); font-size: 0.85rem; font-weight: 500;
+      margin-top: 1rem; text-decoration: none; transition: gap 0.2s;
+    }
+    .story-link:hover { gap: 0.6rem; }
+
+    @media (max-width: 900px) { .stories-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .stories-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="section-label">Human Stories</div>
+  <h1>Change in Their Own <em>Words</em></h1>
+  <p>Every statistic represents a real person. Here are just a few of the 42,000 stories we are honoured to be part of.</p>
+</div>
+
+<section class="section">
+  <div class="stories-grid">
+
+    <div class="story-card">
+      <div class="story-img" style="background:linear-gradient(135deg,#c4894a,#8b5a2b);">
+        <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+          <rect width="280" height="200" fill="#b07840"/>
+          <circle cx="140" cy="80" r="38" fill="#d4a574"/>
+          <rect x="100" y="118" width="80" height="60" fill="#c4612a"/>
+          <ellipse cx="140" cy="58" rx="36" ry="16" fill="#6b3d1e"/>
+          <circle cx="128" cy="74" r="4" fill="#5c3d25"/>
+          <circle cx="152" cy="74" r="4" fill="#5c3d25"/>
+          <path d="M 128 92 Q 140 100 152 92" stroke="#5c3d25" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+      <div class="story-body">
+        <span class="story-tag">Livelihood</span>
+        <h3>"My tailor shop now feeds my four children"</h3>
+        <p>Amina received 6 weeks of vocational training and a startup grant. Today her shop in Kano employs two assistants and supports her entire family.</p>
+        <a href="#" class="story-link">Read her full story →</a>
+      </div>
+    </div>
+
+    <div class="story-card">
+      <div class="story-img" style="background:linear-gradient(135deg,#4f7a54,#3a6b3e);">
+        <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+          <rect width="280" height="200" fill="#456b48"/>
+          <rect x="0" y="120" width="280" height="80" fill="#5a8a40"/>
+          <circle cx="140" cy="85" r="30" fill="#8b5a2b"/>
+          <rect x="112" y="115" width="56" height="55" fill="#5c3d25"/>
+          <ellipse cx="140" cy="58" rx="32" ry="16" fill="#6b3d1e"/>
+          <rect x="170" y="100" width="5" height="50" fill="#8b5a2b" transform="rotate(-15,170,100)"/>
+        </svg>
+      </div>
+      <div class="story-body">
+        <span class="story-tag">Food Security</span>
+        <h3>"Our co-op now supplies vegetables to the whole ward"</h3>
+        <p>Emmanuel joined a cooperative farming project in Anambra. His group harvests enough to sell surplus produce at the local market every week.</p>
+        <a href="#" class="story-link">Read his full story →</a>
+      </div>
+    </div>
+
+    <div class="story-card">
+      <div class="story-img" style="background:linear-gradient(135deg,#c9a227,#a07820);">
+        <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+          <rect width="280" height="200" fill="#b89030"/>
+          <rect x="30" y="50" width="220" height="130" rx="6" fill="#f5e6d0" opacity="0.85"/>
+          <rect x="30" y="50" width="220" height="20" fill="#c4612a"/>
+          <rect x="50" y="80" width="90" height="55" rx="4" fill="#2d4a2f"/>
+          <circle cx="185" cy="115" r="14" fill="#c4894a"/>
+          <rect x="173" y="129" width="24" height="38" fill="#8b3a1a"/>
+          <line x1="185" y1="115" x2="195" y2="90" stroke="#c4894a" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="story-body">
+        <span class="story-tag">Education</span>
+        <h3>"I was the first girl in my village to finish secondary school"</h3>
+        <p>Fatima's scholarship covered school fees for six years. She recently passed her WAEC and dreams of studying engineering at FUTO.</p>
+        <a href="#" class="story-link">Read her full story →</a>
+      </div>
+    </div>
+
+    <div class="story-card">
+      <div class="story-img" style="background:linear-gradient(135deg,#8b3a1a,#5a2010);">
+        <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+          <rect width="280" height="200" fill="#7a3015"/>
+          <rect x="30" y="80" width="220" height="90" rx="8" fill="#8b3a1a"/>
+          <circle cx="80" cy="125" r="22" fill="#c4894a"/>
+          <rect x="62" y="147" width="36" height="40" fill="#8b5a2b"/>
+          <circle cx="160" cy="120" r="20" fill="#d4a574"/>
+          <rect x="144" y="140" width="32" height="38" fill="#a07040"/>
+          <rect x="100" y="100" width="60" height="10" rx="3" fill="#f5e6d0" opacity="0.7"/>
+          <rect x="108" y="118" width="44" height="8" rx="3" fill="#f5e6d0" opacity="0.5"/>
+        </svg>
+      </div>
+      <div class="story-body">
+        <span class="story-tag">Housing</span>
+        <h3>"We used to sleep with the rain coming in. Now we have walls."</h3>
+        <p>Nkechi and her three children lived in a mud house with a leaking roof for seven years. ZACHOMOTERE rebuilt it in three weeks with local labour.</p>
+        <a href="#" class="story-link">Read her full story →</a>
+      </div>
+    </div>
+
+    <div class="story-card">
+      <div class="story-img" style="background:linear-gradient(135deg,#4f7a54,#2d5532);">
+        <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+          <rect width="280" height="200" fill="#3a6b40"/>
+          <ellipse cx="140" cy="180" rx="120" ry="30" fill="#2d5528" opacity="0.6"/>
+          <circle cx="140" cy="80" r="35" fill="#c4894a"/>
+          <rect x="108" y="115" width="64" height="55" fill="#8b5a2b"/>
+          <ellipse cx="140" cy="55" rx="33" ry="15" fill="#6b3d1e"/>
+          <rect x="160" y="60" width="55" height="6" rx="3" fill="#f5e6d0" opacity="0.7"/>
+          <rect x="160" y="74" width="42" height="6" rx="3" fill="#f5e6d0" opacity="0.5"/>
+        </svg>
+      </div>
+      <div class="story-body">
+        <span class="story-tag">Health</span>
+        <h3>"The mobile clinic caught my diabetes before it became dangerous"</h3>
+        <p>Musa had never seen a doctor in 52 years. ZACHOMOTERE's mobile clinic came to his village and diagnosed him in time for treatment to begin.</p>
+        <a href="#" class="story-link">Read his full story →</a>
+      </div>
+    </div>
+
+    <div class="story-card">
+      <div class="story-img" style="background:linear-gradient(135deg,#6b3d1e,#3b2314);">
+        <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+          <rect width="280" height="200" fill="#5c3020"/>
+          <circle cx="80" cy="90" r="25" fill="#c4894a"/>
+          <rect x="60" y="115" width="40" height="50" fill="#8b5a2b"/>
+          <circle cx="160" cy="85" r="28" fill="#8b5a2b"/>
+          <rect x="138" y="113" width="44" height="55" fill="#5c3d25"/>
+          <circle cx="230" cy="92" r="24" fill="#d4a574"/>
+          <rect x="212" y="116" width="36" height="48" fill="#a07040"/>
+          <line x1="80" y1="115" x2="160" y2="113" stroke="#f5c842" stroke-width="2" stroke-dasharray="5,4" opacity="0.6"/>
+          <line x1="160" y1="113" x2="230" y2="116" stroke="#f5c842" stroke-width="2" stroke-dasharray="5,4" opacity="0.6"/>
+        </svg>
+      </div>
+      <div class="story-body">
+        <span class="story-tag">Community</span>
+        <h3>"Our town council finally has a voice in the state capital"</h3>
+        <p>After ZACHOMOTERE's community organising training, Gombe's ward council successfully lobbied for pipe-borne water. Work began in 2025.</p>
+        <a href="#" class="story-link">Read the full story →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="../js/layout.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

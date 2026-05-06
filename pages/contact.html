@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZACHOMOTERE — Contact</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .page-hero {
+      min-height: 38vh; display: flex; flex-direction: column; justify-content: center;
+      padding: 8rem 8vw 4rem; background: var(--cream);
+    }
+    .page-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight: 700; color: var(--brown-deep);
+    }
+    .page-hero h1 em { color: var(--terracotta); font-style: italic; }
+    .page-hero p { font-size: 1.05rem; color: var(--text-mid); max-width: 540px; margin-top: 1rem; line-height: 1.75; }
+
+    .contact-layout {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start;
+    }
+    .contact-form-card {
+      background: var(--cream); border-radius: 20px;
+      padding: 2.5rem; border: 1px solid rgba(196,97,42,0.1);
+    }
+    .contact-form-card h2 {
+      font-family: 'Playfair Display', serif; font-size: 1.5rem;
+      font-weight: 700; color: var(--brown-deep); margin-bottom: 0.5rem;
+    }
+    .contact-form-card > p { font-size: 0.9rem; color: var(--text-mid); margin-bottom: 1.5rem; }
+    .form-label { font-size: 0.82rem; font-weight: 500; color: var(--text-mid); margin-bottom: 0.4rem; display: block; }
+    .form-input {
+      width: 100%; padding: 0.8rem 1rem; border-radius: 10px;
+      border: 1.5px solid rgba(196,97,42,0.2); background: #fff;
+      font-size: 0.95rem; color: var(--text-dark); margin-bottom: 1rem;
+      outline: none; font-family: 'DM Sans', sans-serif;
+    }
+    .form-input:focus { border-color: var(--terracotta); }
+    textarea.form-input { resize: vertical; min-height: 130px; }
+    .form-submit {
+      width: 100%; padding: 1rem; background: var(--terracotta); color: #fff;
+      border: none; border-radius: 50px; font-size: 1rem; font-weight: 500;
+      cursor: pointer; transition: background 0.25s;
+      font-family: 'DM Sans', sans-serif;
+    }
+    .form-submit:hover { background: var(--brown-mid); }
+
+    .contact-info h3 {
+      font-family: 'Playfair Display', serif; font-size: 1.4rem;
+      font-weight: 700; color: var(--brown-deep); margin-bottom: 1.5rem;
+    }
+    .contact-item { display: flex; gap: 1rem; margin-bottom: 1.8rem; align-items: flex-start; }
+    .contact-icon {
+      width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
+      background: rgba(196,97,42,0.1); display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem;
+    }
+    .contact-item h4 { font-size: 0.85rem; font-weight: 500; color: var(--text-light); margin-bottom: 0.2rem; }
+    .contact-item p { font-size: 0.95rem; color: var(--brown-deep); font-weight: 500; }
+    .contact-item a { color: var(--terracotta); text-decoration: none; font-size: 0.95rem; font-weight: 500; }
+    .map-placeholder {
+      margin-top: 2rem; border-radius: 14px; overflow: hidden;
+      height: 200px; background: var(--cream); border: 1px solid rgba(196,97,42,0.1);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--text-light); font-size: 0.875rem;
+    }
+
+    @media (max-width: 900px) {
+      .contact-layout { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="section-label">Get in Touch</div>
+  <h1>We'd Love to <em>Hear</em> from You</h1>
+  <p>Whether you want to volunteer, partner, donate, or just learn more — our team is ready to respond within 48 hours.</p>
+</div>
+
+<section class="section">
+  <div class="contact-layout">
+
+    <!-- FORM -->
+    <div class="contact-form-card">
+      <h2>Send Us a Message</h2>
+      <p>Fill in the form below and we'll get back to you promptly.</p>
+      <label class="form-label">Full Name</label>
+      <input class="form-input" type="text" placeholder="Your full name" />
+      <label class="form-label">Email Address</label>
+      <input class="form-input" type="email" placeholder="you@example.com" />
+      <label class="form-label">Subject</label>
+      <select class="form-input">
+        <option>General Enquiry</option>
+        <option>Volunteer Application</option>
+        <option>Corporate Partnership</option>
+        <option>Media & Press</option>
+        <option>Donation Support</option>
+        <option>Program Information</option>
+      </select>
+      <label class="form-label">Message</label>
+      <textarea class="form-input" placeholder="Tell us how we can help you or how you'd like to help us..."></textarea>
+      <button class="form-submit">Send Message →</button>
+    </div>
+
+    <!-- CONTACT INFO -->
+    <div class="contact-info">
+      <h3>Our Contact Details</h3>
+      <div class="contact-item">
+        <div class="contact-icon">📧</div>
+        <div>
+          <h4>Email Us</h4>
+          <a href="mailto:info@zachomotere.org">info@zachomotere.org</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div>
+          <h4>Call Us</h4>
+          <p>+234 801 234 5678</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <h4>Our Office</h4>
+          <p>14 Community Drive, Victoria Island,<br>Lagos State, Nigeria</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🕐</div>
+        <div>
+          <h4>Office Hours</h4>
+          <p>Monday – Friday: 8:00 AM – 5:00 PM<br>Saturday: 9:00 AM – 1:00 PM</p>
+        </div>
+      </div>
+      <div class="map-placeholder">
+        📍 Map — 14 Community Drive, Victoria Island, Lagos
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="../js/layout.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

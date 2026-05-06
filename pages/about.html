@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZACHOMOTERE — About Us</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .page-hero {
+      min-height: 40vh; display: flex; flex-direction: column; justify-content: center;
+      padding: 8rem 8vw 4rem; background: var(--cream);
+    }
+    .page-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight: 700;
+      color: var(--brown-deep); line-height: 1.15;
+    }
+    .page-hero h1 em { color: var(--terracotta); font-style: italic; }
+    .page-hero p { font-size: 1.05rem; color: var(--text-mid); max-width: 540px; margin-top: 1rem; line-height: 1.75; }
+
+    .about-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center;
+    }
+    .about-visual {
+      border-radius: 20px; overflow: hidden;
+      background: var(--brown-mid); height: 380px;
+    }
+    .values-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem;
+    }
+    .value-card {
+      padding: 1.8rem; border-radius: 14px; background: var(--cream);
+      border: 1px solid rgba(196,97,42,0.1);
+    }
+    .value-card h4 {
+      font-family: 'Playfair Display', serif; font-size: 1.05rem;
+      font-weight: 700; color: var(--brown-deep); margin-bottom: 0.5rem;
+    }
+    .value-card p { font-size: 0.875rem; color: var(--text-mid); line-height: 1.65; }
+
+    /* TEAM */
+    .team-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem; margin-top: 3.5rem;
+    }
+    .team-card { text-align: center; }
+    .team-avatar {
+      width: 100px; height: 100px; border-radius: 50%;
+      margin: 0 auto 1rem; display: flex; align-items: center; justify-content: center;
+      font-size: 2.5rem; border: 3px solid var(--sand);
+    }
+    .team-card h4 {
+      font-family: 'Playfair Display', serif; font-size: 1rem;
+      font-weight: 700; color: var(--brown-deep); margin-bottom: 0.25rem;
+    }
+    .team-card span { font-size: 0.8rem; color: var(--text-light); }
+
+    @media (max-width: 900px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .team-grid { grid-template-columns: repeat(2, 1fr); }
+      .values-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="section-label">Who We Are</div>
+  <h1>Built on <em>Compassion</em>,<br>Driven by Impact</h1>
+  <p>ZACHOMOTERE is a private non-governmental organisation founded in 2009 with one mission: to walk alongside Nigeria's most vulnerable families until they no longer need us.</p>
+</div>
+
+<!-- ABOUT STORY -->
+<section class="section">
+  <div class="about-grid">
+    <div>
+      <div class="section-label">Our Story</div>
+      <div class="section-title">From One Community to <em>Eighteen</em></div>
+      <p style="margin-top:1.2rem;color:var(--text-mid);line-height:1.8;font-size:0.98rem;">
+        ZACHOMOTERE began in a single ward in Lagos with a team of five volunteers and a rented room. We believed that poverty was not a character trait — it was a circumstance, and circumstances can change.
+      </p>
+      <p style="margin-top:1rem;color:var(--text-mid);line-height:1.8;font-size:0.98rem;">
+        Over 15 years, we have grown into a structured private NGO operating across 18 communities in Lagos, Kano, Anambra, and Rivers states — reaching over 42,000 people with housing, food, education, and livelihood programs.
+      </p>
+      <p style="margin-top:1rem;color:var(--text-mid);line-height:1.8;font-size:0.98rem;">
+        We remain proudly private — not beholden to government cycles — and accountable only to the communities we serve.
+      </p>
+    </div>
+    <div class="about-visual">
+      <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+        <rect width="500" height="380" fill="#6b3d1e"/>
+        <circle cx="380" cy="60" r="40" fill="#f5c842" opacity="0.6"/>
+        <rect x="0" y="200" width="500" height="180" fill="#5a3010" opacity="0.6"/>
+        <rect x="40" y="170" width="100" height="100" fill="#8b3a1a"/>
+        <polygon points="30,170 150,170 90,120" fill="#6b2d14"/>
+        <rect x="180" y="185" width="80" height="85" fill="#7a4e1e"/>
+        <polygon points="170,185 270,185 220,140" fill="#5a3010"/>
+        <rect x="300" y="175" width="110" height="95" fill="#8b3a1a"/>
+        <polygon points="290,175 420,175 355,125" fill="#6b2d14"/>
+        <ellipse cx="160" cy="268" rx="12" ry="12" fill="#c4894a"/>
+        <rect x="152" y="280" width="16" height="32" fill="#8b5a2b"/>
+        <ellipse cx="200" cy="265" rx="10" ry="10" fill="#d4a574"/>
+        <rect x="192" y="275" width="14" height="30" fill="#a07040"/>
+        <ellipse cx="240" cy="270" rx="11" ry="11" fill="#8b5a2b"/>
+        <rect x="232" y="281" width="15" height="30" fill="#5c3d25"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="section" style="background:var(--cream);">
+  <div class="section-label">What Guides Us</div>
+  <div class="section-title">Our Core <em>Values</em></div>
+  <div class="values-grid">
+    <div class="value-card"><h4>🌱 Dignity First</h4><p>Every person we serve is treated as a full human being with rights, agency, and worth — not a charity case.</p></div>
+    <div class="value-card"><h4>🤝 Community-Led</h4><p>We do not impose solutions. We listen, co-design, and implement programs shaped by the people who live them.</p></div>
+    <div class="value-card"><h4>📊 Radical Transparency</h4><p>87% of all funds go directly to programs. We publish annual reports and open our books to partners and communities.</p></div>
+    <div class="value-card"><h4>🔒 Independence</h4><p>As a private NGO, we are not subject to government budget cycles. Our work continues regardless of political seasons.</p></div>
+    <div class="value-card"><h4>♻️ Sustainability</h4><p>We build programs that outlive our involvement — training local staff, transferring ownership, and building lasting institutions.</p></div>
+    <div class="value-card"><h4>💡 Innovation</h4><p>We constantly test new approaches, learn from failure, and adapt. Doing the same thing while expecting change is not our way.</p></div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section" id="team">
+  <div class="section-label">Our People</div>
+  <div class="section-title">Led by Those Who <em>Care</em></div>
+  <div class="team-grid">
+    <div class="team-card">
+      <div class="team-avatar" style="background:linear-gradient(135deg,#c4894a,#8b5a2b);">👩🏾</div>
+      <h4>Dr. Chioma Okafor</h4><span>Executive Director</span>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar" style="background:linear-gradient(135deg,#4f7a54,#3a6b3e);">👨🏿</div>
+      <h4>Emeka Nwosu</h4><span>Head of Programs</span>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar" style="background:linear-gradient(135deg,#c9a227,#a07820);">👩🏽</div>
+      <h4>Halima Bello</h4><span>Community Liaison</span>
+    </div>
+    <div class="team-card">
+      <div class="team-avatar" style="background:linear-gradient(135deg,#c4612a,#8b3a1a);">👨🏾</div>
+      <h4>Tunde Adeyemi</h4><span>Finance & Operations</span>
+    </div>
+  </div>
+</section>
+
+<script src="../js/layout.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

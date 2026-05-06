@@ -1,0 +1,164 @@
+/* ============================================================
+   ZACHOMOTERE — Private NGO
+   Global Stylesheet
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap');
+
+/* ─── CSS VARIABLES ─── */
+:root {
+  --cream: #f5f0e8;
+  --warm-white: #faf8f3;
+  --terracotta: #c4612a;
+  --terracotta-light: #e07b45;
+  --brown-deep: #3b2314;
+  --brown-mid: #6b3d1e;
+  --sand: #d4b896;
+  --sage: #7a9e7e;
+  --sage-dark: #4f7a54;
+  --text-dark: #2a1a0e;
+  --text-mid: #5c3d25;
+  --text-light: #9a7a5e;
+}
+
+/* ─── RESET ─── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--warm-white);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+/* ─── NAVIGATION ─── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.2rem 5vw;
+  background: rgba(245,240,232,0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(196,97,42,0.12);
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem; font-weight: 700;
+  color: var(--brown-deep);
+  letter-spacing: -0.5px;
+  text-decoration: none;
+}
+.logo span { color: var(--terracotta); }
+nav ul { list-style: none; display: flex; gap: 2.5rem; }
+nav ul a {
+  text-decoration: none; font-size: 0.9rem; font-weight: 500;
+  color: var(--text-mid); letter-spacing: 0.3px;
+  transition: color 0.2s;
+}
+nav ul a:hover { color: var(--terracotta); }
+nav ul a.active { color: var(--terracotta); }
+.nav-cta {
+  background: var(--terracotta); color: #fff !important;
+  padding: 0.6rem 1.4rem; border-radius: 50px;
+  transition: background 0.2s !important;
+}
+.nav-cta:hover { background: var(--brown-mid) !important; color: #fff !important; }
+
+/* ─── BUTTONS ─── */
+.btn-primary {
+  background: var(--terracotta); color: #fff;
+  border: none; padding: 0.9rem 2rem; border-radius: 50px;
+  font-size: 0.95rem; font-weight: 500; cursor: pointer;
+  transition: background 0.25s, transform 0.2s;
+  text-decoration: none; display: inline-block;
+}
+.btn-primary:hover { background: var(--brown-mid); transform: translateY(-2px); }
+.btn-ghost {
+  color: var(--text-mid); font-size: 0.95rem; font-weight: 500;
+  text-decoration: none; display: flex; align-items: center; gap: 0.4rem;
+  transition: color 0.2s;
+}
+.btn-ghost:hover { color: var(--terracotta); }
+
+/* ─── SECTION LAYOUT ─── */
+.section { padding: 6rem 8vw; }
+.section-label {
+  font-size: 0.75rem; font-weight: 500; letter-spacing: 2.5px;
+  text-transform: uppercase; color: var(--sage-dark); margin-bottom: 1rem;
+}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 3vw, 2.8rem); font-weight: 700;
+  color: var(--brown-deep); line-height: 1.2; max-width: 520px;
+}
+.section-title em { color: var(--terracotta); font-style: italic; }
+
+/* ─── MISSION STRIP ─── */
+.mission-strip {
+  background: var(--terracotta);
+  padding: 2rem 8vw;
+  display: flex; align-items: center; justify-content: space-between; gap: 2rem;
+}
+.mission-strip p {
+  font-family: 'Playfair Display', serif; font-style: italic;
+  font-size: 1.25rem; color: #fff; max-width: 680px; line-height: 1.6;
+}
+.mission-strip a {
+  color: #fff; font-size: 0.85rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 1.5px;
+  text-decoration: none; white-space: nowrap;
+  border-bottom: 1px solid rgba(255,255,255,0.5);
+  padding-bottom: 2px; transition: border-color 0.2s;
+}
+.mission-strip a:hover { border-color: #fff; }
+
+/* ─── FOOTER ─── */
+footer { background: var(--brown-deep); padding: 4rem 8vw 2rem; }
+.footer-grid {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem; padding-bottom: 3rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.footer-brand .logo { color: var(--cream); }
+.footer-brand p { font-size: 0.875rem; color: var(--sand); line-height: 1.7; margin-top: 1rem; max-width: 260px; }
+.footer-col h5 {
+  font-size: 0.8rem; font-weight: 500; letter-spacing: 1.5px;
+  text-transform: uppercase; color: var(--sand); margin-bottom: 1.2rem;
+}
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+.footer-col ul a {
+  text-decoration: none; font-size: 0.875rem;
+  color: rgba(255,255,255,0.6); transition: color 0.2s;
+}
+.footer-col ul a:hover { color: var(--terracotta-light); }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 2rem; font-size: 0.8rem; color: rgba(255,255,255,0.35);
+}
+.socials { display: flex; gap: 1rem; }
+.social-btn {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.85rem; cursor: pointer; transition: background 0.2s;
+  color: rgba(255,255,255,0.6); text-decoration: none;
+}
+.social-btn:hover { background: var(--terracotta); color: #fff; }
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; } to { opacity: 1; }
+}
+.scene { width: 100%; height: 100%; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  nav ul { display: none; }
+  .mission-strip { flex-direction: column; }
+}

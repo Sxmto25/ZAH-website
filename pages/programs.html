@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZACHOMOTERE — Our Programs</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .page-hero {
+      min-height: 40vh; display: flex; flex-direction: column; justify-content: center;
+      padding: 8rem 8vw 4rem; background: var(--cream);
+    }
+    .page-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 4vw, 3.5rem); font-weight: 700; color: var(--brown-deep);
+    }
+    .page-hero h1 em { color: var(--terracotta); font-style: italic; }
+    .page-hero p { font-size: 1.05rem; color: var(--text-mid); max-width: 540px; margin-top: 1rem; line-height: 1.75; }
+
+    .programs-list { display: flex; flex-direction: column; gap: 5rem; margin-top: 3rem; }
+    .program-item {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+    }
+    .program-item.reverse { direction: rtl; }
+    .program-item.reverse > * { direction: ltr; }
+    .program-visual {
+      border-radius: 20px; overflow: hidden; height: 320px;
+    }
+    .program-tag {
+      display: inline-block; font-size: 0.72rem; font-weight: 500;
+      letter-spacing: 1.5px; text-transform: uppercase;
+      color: var(--sage-dark); margin-bottom: 0.8rem;
+    }
+    .program-item h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem; font-weight: 700; color: var(--brown-deep);
+      margin-bottom: 1rem; line-height: 1.2;
+    }
+    .program-item p { font-size: 0.95rem; color: var(--text-mid); line-height: 1.8; margin-bottom: 0.8rem; }
+    .program-stat {
+      display: flex; gap: 2rem; margin-top: 1.5rem;
+      padding-top: 1.5rem; border-top: 1px solid rgba(196,97,42,0.15);
+    }
+    .p-stat-num {
+      font-family: 'Playfair Display', serif; font-size: 1.6rem;
+      font-weight: 700; color: var(--terracotta);
+    }
+    .p-stat-label { font-size: 0.78rem; color: var(--text-light); margin-top: 0.2rem; }
+
+    @media (max-width: 900px) {
+      .program-item, .program-item.reverse { grid-template-columns: 1fr; direction: ltr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="section-label">What We Do</div>
+  <h1>Programs That Create <em>Real Change</em></h1>
+  <p>Six interconnected areas of work — each one designed to address a root cause of poverty, not just its symptoms.</p>
+</div>
+
+<section class="section">
+  <div class="programs-list">
+
+    <!-- HOUSING -->
+    <div class="program-item">
+      <div class="program-visual" style="background:linear-gradient(135deg,#c4894a,#8b3a1a);">
+        <svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+          <rect width="500" height="320" fill="#a06030"/>
+          <rect x="50" y="140" width="130" height="110" fill="#8b3a1a"/>
+          <polygon points="35,140 195,140 115,80" fill="#6b2d14"/>
+          <rect x="90" y="195" width="50" height="55" fill="#3b2314"/>
+          <rect x="200" y="155" width="100" height="100" fill="#7a4e1e"/>
+          <polygon points="188,155 312,155 250,105" fill="#5a3010"/>
+          <rect x="330" y="145" width="120" height="110" fill="#8b3a1a"/>
+          <polygon points="318,145 462,145 390,90" fill="#6b2d14"/>
+          <rect x="0" y="250" width="500" height="70" fill="#6b3d1e" opacity="0.7"/>
+        </svg>
+      </div>
+      <div>
+        <span class="program-tag">🏠 Program 01</span>
+        <h2>Affordable Housing Initiative</h2>
+        <p>We partner with local construction cooperatives, state governments, and diaspora donors to build and renovate homes for families living in structurally unsafe conditions.</p>
+        <p>Each home build involves the community — residents contribute labour, learn construction skills, and take ownership of the finished structure.</p>
+        <div class="program-stat">
+          <div><div class="p-stat-num">3,200</div><div class="p-stat-label">Homes built or renovated</div></div>
+          <div><div class="p-stat-num">18</div><div class="p-stat-label">States of operation</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOD -->
+    <div class="program-item reverse">
+      <div class="program-visual" style="background:linear-gradient(135deg,#4f7a54,#2d5e32);">
+        <svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+          <rect width="500" height="320" fill="#3a6b3e"/>
+          <rect x="0" y="200" width="500" height="120" fill="#2d5528"/>
+          <ellipse cx="80" cy="200" rx="50" ry="30" fill="#4f7a54"/>
+          <ellipse cx="180" cy="195" rx="45" ry="28" fill="#7a9e7e"/>
+          <ellipse cx="280" cy="200" rx="55" ry="32" fill="#4f7a54"/>
+          <ellipse cx="400" cy="195" rx="48" ry="29" fill="#7a9e7e"/>
+          <rect x="70" y="170" width="8" height="30" fill="#5a3010"/>
+          <rect x="170" y="165" width="8" height="30" fill="#5a3010"/>
+          <rect x="270" y="168" width="8" height="32" fill="#5a3010"/>
+          <circle cx="220" cy="100" r="50" fill="#f5c842" opacity="0.5"/>
+          <ellipse cx="250" cy="240" rx="15" ry="9" fill="#e07b45" opacity="0.9"/>
+          <ellipse cx="310" cy="235" rx="12" ry="8" fill="#e07b45" opacity="0.8"/>
+        </svg>
+      </div>
+      <div>
+        <span class="program-tag">🌾 Program 02</span>
+        <h2>Food Security & Community Farming</h2>
+        <p>We establish cooperative farms, community food banks, and dry-season irrigation projects to ensure consistent food access year-round.</p>
+        <p>Cooperatives are trained in sustainable practices, bookkeeping, and how to sell surplus produce at fair prices through our partner markets.</p>
+        <div class="program-stat">
+          <div><div class="p-stat-num">120+</div><div class="p-stat-label">Active food cooperatives</div></div>
+          <div><div class="p-stat-num">15K</div><div class="p-stat-label">Families receiving food aid</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="program-item">
+      <div class="program-visual" style="background:linear-gradient(135deg,#c9a227,#8b6a00);">
+        <svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+          <rect width="500" height="320" fill="#b08020"/>
+          <rect x="50" y="80" width="400" height="200" rx="10" fill="#f5e6d0" opacity="0.9"/>
+          <rect x="50" y="80" width="400" height="30" fill="#c4612a"/>
+          <rect x="70" y="130" width="150" height="90" rx="6" fill="#2d4a2f"/>
+          <text x="145" y="175" text-anchor="middle" font-size="14" fill="#a8d5a2">A B C D</text>
+          <text x="145" y="198" text-anchor="middle" font-size="12" fill="#a8d5a2">1+1=2</text>
+          <circle cx="310" cy="185" r="20" fill="#c4894a"/>
+          <rect x="295" y="205" width="30" height="45" fill="#8b5a2b"/>
+          <circle cx="360" cy="180" r="18" fill="#8b5a2b"/>
+          <rect x="346" y="198" width="28" height="42" fill="#5c3d25"/>
+          <circle cx="410" cy="187" r="19" fill="#d4a574"/>
+          <rect x="396" y="206" width="28" height="44" fill="#a07040"/>
+          <line x1="310" y1="185" x2="320" y2="158" stroke="#c4894a" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div>
+        <span class="program-tag">📚 Program 03</span>
+        <h2>Education Access & Scholarships</h2>
+        <p>We fund full scholarships from primary through tertiary level, with a deliberate 60% focus on girls — the most consistently underserved group in our target communities.</p>
+        <p>Scholarship recipients receive mentorship, exam preparation support, and career counselling alongside their tuition funding.</p>
+        <div class="program-stat">
+          <div><div class="p-stat-num">8,500</div><div class="p-stat-label">Scholarships awarded</div></div>
+          <div><div class="p-stat-num">62%</div><div class="p-stat-label">Female beneficiaries</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIVELIHOODS -->
+    <div class="program-item reverse">
+      <div class="program-visual" style="background:linear-gradient(135deg,#c4612a,#8b3a1a);">
+        <svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+          <rect width="500" height="320" fill="#a04020"/>
+          <rect x="50" y="100" width="400" height="180" rx="8" fill="#f5e6d0" opacity="0.85"/>
+          <rect x="80" y="140" width="100" height="80" fill="#d4b896"/>
+          <rect x="200" y="130" width="80" height="90" fill="#c4894a"/>
+          <rect x="300" y="145" width="120" height="75" fill="#8b5a2b"/>
+          <circle cx="130" cy="230" r="18" fill="#8b5a2b"/>
+          <rect x="116" y="248" width="28" height="40" fill="#5c3d25"/>
+          <circle cx="240" cy="225" r="20" fill="#c4894a"/>
+          <rect x="225" y="245" width="30" height="43" fill="#8b5a2b"/>
+          <circle cx="360" cy="228" r="18" fill="#d4a574"/>
+          <rect x="346" y="246" width="28" height="42" fill="#a07040"/>
+        </svg>
+      </div>
+      <div>
+        <span class="program-tag">💼 Program 04</span>
+        <h2>Livelihood Training & Micro-Grants</h2>
+        <p>Six-week intensive vocational programs in tailoring, technology, carpentry, food processing, and agricultural enterprise — followed by a startup micro-grant to launch.</p>
+        <p>94% of graduates remain employed or running a business one year after completing the program.</p>
+        <div class="program-stat">
+          <div><div class="p-stat-num">6,400</div><div class="p-stat-label">Graduates trained</div></div>
+          <div><div class="p-stat-num">94%</div><div class="p-stat-label">1-year employment rate</div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="../js/layout.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
